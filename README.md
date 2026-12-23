@@ -25,20 +25,21 @@ The game features a growing snake that consumes apples while avoiding collisions
 
 ## File Description
 
-| **FILE**               | **DESCRIPTION**                                     |
-| :--------------------: | --------------------------------------------------- |
-| `assets`               | Contains the resources required for the repository. |
-| `main.h`               | Header file with structure and function prototypes. |
-| `main.c`               | Entry point of the program, contains the main loop. |
-| `disable_canonical.c`  | Disables canonical mode for Terminal input.         |
-| `print_game_title.c`   | Prints the game title ASCII art.                    |
-| `print_playground.c`   | Prints the playground of the game.                  |
-| `generate_snake.c`     | Generates and moves the snake in the game.          |
-| `get_keyboard_input.c` | Gets keyboard input for controlling the snake.      |
-| `generate_apple.c`     | Generates the apple's position in the game.         |
-| `print_game_over.c`    | Prints the game over message when the game ends.    |
-| `best_score.c`         | Handles reading and writing the best score.         |
-| `README.md`            | The README file you are currently reading 😉.       |
+| **FILE**               | **DESCRIPTION**                                                                   |
+| :--------------------: | --------------------------------------------------------------------------------- |
+| `assets`               | Contains the resources required for the repository.                               |
+| `main.h`               | Header file with structure and function prototypes.                               |
+| `main.c`               | Entry point of the program, contains the main loop.                               |
+| `disable_canonical.c`  | Disables canonical mode for Terminal input.                                       |
+| `print_game_title.c`   | Prints the game title ASCII art.                                                  |
+| `print_playground.c`   | Prints the playground of the game.                                                |
+| `generate_snake.c`     | Generates and moves the snake in the game.                                        |
+| `get_keyboard_input.c` | Gets keyboard input for controlling the snake.                                    |
+| `generate_apple.c`     | Generates the apple's position in the game.                                       |
+| `print_game_over.c`    | Prints the game over message when the game ends.                                  |
+| `best_score.c`         | Handles reading and writing the best score.                                       |
+| `LICENSE`           | Defines the terms and conditions for using, modifying, and distributing the project. |
+| `README.md`            | The README file you are currently reading 😉.                                     |
 
 ## Installation & Usage
 
